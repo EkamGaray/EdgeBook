@@ -1,16 +1,29 @@
 # Edgebook privacy policy
 
-Last updated: 16 November 2026
+Last updated: 7 December 2026
 
 Edgebook is a trading journal. This policy explains what happens to the information you put in it.
 
 ## In short
 
-Edgebook does not collect, send or sell any of your data. Everything you enter stays on your device.
+Without an account, everything you enter stays on your device. With an account (optional), a copy of your journal is kept on our server so it can sync between your devices. Edgebook never sells your data, shows ads or tracks you.
 
-## What the app stores
+## What the app stores on your device
 
-The app stores what you enter — your trades, screenshots, plans, Playbook and reviews — only on your own device, in the app's storage. There is no account, no server and no cloud copy made by the app. Deleting the app deletes this data.
+The app stores what you enter ‚Äî your trades, screenshots, plans, Playbook and reviews ‚Äî in its own storage on your device. Deleting the app deletes this data from the device.
+
+## Account and sync (optional)
+
+You can use Edgebook without an account. If you sign in (with Apple, Google or an email code), the app stores:
+
+- your email address and an account ID, to know which journal is yours;
+- a copy of your journal (trades, plans, Playbook, reviews and settings), so your devices stay in sync.
+
+Chart screenshots are not uploaded: they stay on the device where you added them.
+
+This data is stored with Supabase, our database provider, on servers in the EU (Frankfurt), and is sent over an encrypted connection. Only your own account can read your journal. Sign-in codes are emailed through Resend, our email provider. If you sign in with Apple or Google, they confirm who you are; Edgebook receives only your email address and an account ID.
+
+Delete your account any time in Settings ‚Üí Account ‚Üí Delete account. That removes your account and the journal copy from the server; the journal on your device stays.
 
 ## Photos
 
